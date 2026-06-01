@@ -1,0 +1,69 @@
+{
+  "rows": 32000,
+  "rows_by_split": {
+    "train": 24000,
+    "val": 4000,
+    "test": 4000
+  },
+  "rows_by_traj_kind": {
+    "straight": 6400,
+    "lane_change": 6400,
+    "double_lane_change": 6400,
+    "circle": 6400,
+    "sine_track": 6400
+  },
+  "rows_by_noise_level": {
+    "low": 11000,
+    "medium": 11000,
+    "high": 10000
+  },
+  "failed_rows": 0,
+  "failed_rate": 0.0,
+  "controllers": 100,
+  "scenarios": 320,
+  "rows_per_scenario": 100,
+  "rows_per_controller": 320,
+  "scenario_split_counts": {
+    "train": 48,
+    "val": 8,
+    "test": 8
+  },
+  "scenario_fields": [
+    "traj_kind",
+    "scenario_local_idx",
+    "split",
+    "noise_level",
+    "noise_low",
+    "noise_medium",
+    "noise_high",
+    "noise_scale",
+    "disturbance_scale",
+    "init_scale",
+    "base_speed",
+    "y_target",
+    "radius",
+    "amp",
+    "step_t",
+    "step_t2",
+    "width",
+    "freq",
+    "phase",
+    "noise_pos_std",
+    "noise_theta_std",
+    "noise_v_std",
+    "noise_omega_std",
+    "disturbance_v",
+    "disturbance_omega",
+    "init_x",
+    "init_y",
+    "init_theta",
+    "init_v",
+    "init_omega",
+    "scenario_id",
+    "traj_straight",
+    "traj_lane_change",
+    "traj_double_lane_change",
+    "traj_circle",
+    "traj_sine_track"
+  ]
+}

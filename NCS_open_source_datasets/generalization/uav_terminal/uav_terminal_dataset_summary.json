@@ -1,0 +1,56 @@
+{
+  "rows": 16000,
+  "rows_by_split": {
+    "train": 12000,
+    "val": 2000,
+    "test": 2000
+  },
+  "rows_by_traj_kind": {
+    "tail_chase": 3200,
+    "crossing_left": 3200,
+    "crossing_right": 3200,
+    "evade_turn": 3200,
+    "weave": 3200
+  },
+  "failed_rows": 0,
+  "failed_rate": 0.0,
+  "controllers": 100,
+  "scenarios": 160,
+  "rows_per_scenario": 100,
+  "rows_per_controller": 160,
+  "scenario_split_counts": {
+    "train": 24,
+    "val": 4,
+    "test": 4
+  },
+  "scenario_fields": [
+    "traj_kind",
+    "split",
+    "pursuer_speed",
+    "target_speed",
+    "initial_range",
+    "initial_los_deg",
+    "initial_heading_deg",
+    "target_heading_deg",
+    "wind_x",
+    "wind_y",
+    "noise_range_std",
+    "noise_bearing_std",
+    "noise_heading_std",
+    "noise_target_speed_std",
+    "noise_target_heading_std",
+    "tau_omega",
+    "capture_radius",
+    "turn_bias",
+    "turn_amp",
+    "turn_freq",
+    "switch_t",
+    "switch_width",
+    "scenario_id",
+    "kind_tail_chase",
+    "kind_crossing_left",
+    "kind_crossing_right",
+    "kind_evade_turn",
+    "kind_weave"
+  ]
+}

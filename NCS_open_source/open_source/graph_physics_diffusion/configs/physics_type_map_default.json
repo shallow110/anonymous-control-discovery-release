@@ -1,0 +1,28 @@
+{
+  "frames": ["EARTH", "BODY", "LOS", "NONE", "UNKNOWN"],
+  "axes": ["X", "Y", "Z", "NONE", "UNKNOWN"],
+  "features": {
+    "pos_error_now": {"kind": "vec3", "dim": {"L": 1}, "frame": "EARTH", "axis": "NONE"},
+    "zem_rel": {"kind": "vec3", "dim": {"L": 1}, "frame": "EARTH", "axis": "NONE"},
+    "zem": {"kind": "vec3", "dim": {"L": 1}, "frame": "EARTH", "axis": "NONE"},
+    "pos": {"kind": "vec3", "dim": {"L": 1}, "frame": "EARTH", "axis": "NONE"},
+    "target_pos": {"kind": "vec3", "dim": {"L": 1}, "frame": "EARTH", "axis": "NONE"},
+    "relative_velocity": {"kind": "vec3", "dim": {"L": 1, "T": -1}, "frame": "EARTH", "axis": "NONE"},
+    "vel_earth": {"kind": "vec3", "dim": {"L": 1, "T": -1}, "frame": "EARTH", "axis": "NONE"},
+    "target_vel": {"kind": "vec3", "dim": {"L": 1, "T": -1}, "frame": "EARTH", "axis": "NONE"},
+    "relative_accel": {"kind": "vec3", "dim": {"L": 1, "T": -2}, "frame": "EARTH", "axis": "NONE"},
+    "pn_accel_earth": {"kind": "vec3", "dim": {"L": 1, "T": -2}, "frame": "EARTH", "axis": "NONE"},
+    "los_now": {"kind": "vec3", "dim": {}, "frame": "EARTH", "axis": "NONE"},
+    "los_hat": {"kind": "vec3", "dim": {}, "frame": "EARTH", "axis": "NONE"},
+    "los_rate_rel": {"kind": "vec3", "dim": {"T": -1}, "frame": "EARTH", "axis": "NONE"},
+    "los_rate": {"kind": "vec3", "dim": {"T": -1}, "frame": "EARTH", "axis": "NONE"},
+    "los_rate_rel_accel": {"kind": "vec3", "dim": {"T": -2}, "frame": "EARTH", "axis": "NONE"},
+    "distance": {"kind": "scalar", "dim": {"L": 1}, "frame": "NONE", "axis": "NONE"},
+    "speed": {"kind": "scalar", "dim": {"L": 1, "T": -1}, "frame": "NONE", "axis": "NONE"},
+    "closing_velocity_rel": {"kind": "scalar", "dim": {"L": 1, "T": -1}, "frame": "NONE", "axis": "NONE"},
+    "closing_velocity": {"kind": "scalar", "dim": {"L": 1, "T": -1}, "frame": "NONE", "axis": "NONE"},
+    "closing_accel_rel": {"kind": "scalar", "dim": {"L": 1, "T": -2}, "frame": "NONE", "axis": "NONE"},
+    "lead_angle": {"kind": "scalar", "dim": {"RAD": 1}, "frame": "NONE", "axis": "NONE"},
+    "lead_cos": {"kind": "scalar", "dim": {}, "frame": "NONE", "axis": "NONE"}
+  }
+}

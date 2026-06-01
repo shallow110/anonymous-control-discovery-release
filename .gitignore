@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+outputs/
+NCS_open_source/open_source/graph_physics/artifacts/
+NCS_open_source/open_source/graph_physics_diffusion/artifacts/
+NCS_open_source/gradient_guided_generation_only/artifacts/
+NCS_open_source/generalization/*/artifacts/

@@ -1,0 +1,100 @@
+{"controller_id": "uav_term_ctrl_000", "guidance_name": "hdg_p", "guidance_family": "heading", "expression": "heading_err", "coeff": 0.55, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_001", "guidance_name": "hdg_p", "guidance_family": "heading", "expression": "heading_err", "coeff": 0.55, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_002", "guidance_name": "hdg_p", "guidance_family": "heading", "expression": "heading_err", "coeff": 0.8, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_003", "guidance_name": "hdg_p", "guidance_family": "heading", "expression": "heading_err", "coeff": 0.8, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_004", "guidance_name": "hdg_p", "guidance_family": "heading", "expression": "heading_err", "coeff": 1.05, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_005", "guidance_name": "hdg_p", "guidance_family": "heading", "expression": "heading_err", "coeff": 1.05, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_006", "guidance_name": "hdg_p", "guidance_family": "heading", "expression": "heading_err", "coeff": 1.3, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_007", "guidance_name": "hdg_p", "guidance_family": "heading", "expression": "heading_err", "coeff": 1.3, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_008", "guidance_name": "hdg_p", "guidance_family": "heading", "expression": "heading_err", "coeff": 1.55, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_009", "guidance_name": "hdg_p", "guidance_family": "heading", "expression": "heading_err", "coeff": 1.55, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_010", "guidance_name": "hdg_preview", "guidance_family": "heading_preview", "expression": "(heading_err_preview + 0.5 * heading_err)", "coeff": 0.55, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_011", "guidance_name": "hdg_preview", "guidance_family": "heading_preview", "expression": "(heading_err_preview + 0.5 * heading_err)", "coeff": 0.55, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_012", "guidance_name": "hdg_preview", "guidance_family": "heading_preview", "expression": "(heading_err_preview + 0.5 * heading_err)", "coeff": 0.8, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_013", "guidance_name": "hdg_preview", "guidance_family": "heading_preview", "expression": "(heading_err_preview + 0.5 * heading_err)", "coeff": 0.8, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_014", "guidance_name": "hdg_preview", "guidance_family": "heading_preview", "expression": "(heading_err_preview + 0.5 * heading_err)", "coeff": 1.05, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_015", "guidance_name": "hdg_preview", "guidance_family": "heading_preview", "expression": "(heading_err_preview + 0.5 * heading_err)", "coeff": 1.05, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_016", "guidance_name": "hdg_preview", "guidance_family": "heading_preview", "expression": "(heading_err_preview + 0.5 * heading_err)", "coeff": 1.3, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_017", "guidance_name": "hdg_preview", "guidance_family": "heading_preview", "expression": "(heading_err_preview + 0.5 * heading_err)", "coeff": 1.3, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_018", "guidance_name": "hdg_preview", "guidance_family": "heading_preview", "expression": "(heading_err_preview + 0.5 * heading_err)", "coeff": 1.55, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_019", "guidance_name": "hdg_preview", "guidance_family": "heading_preview", "expression": "(heading_err_preview + 0.5 * heading_err)", "coeff": 1.55, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_020", "guidance_name": "los_rate", "guidance_family": "los_rate", "expression": "los_rate_norm", "coeff": 0.55, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_021", "guidance_name": "los_rate", "guidance_family": "los_rate", "expression": "los_rate_norm", "coeff": 0.55, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_022", "guidance_name": "los_rate", "guidance_family": "los_rate", "expression": "los_rate_norm", "coeff": 0.8, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_023", "guidance_name": "los_rate", "guidance_family": "los_rate", "expression": "los_rate_norm", "coeff": 0.8, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_024", "guidance_name": "los_rate", "guidance_family": "los_rate", "expression": "los_rate_norm", "coeff": 1.05, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_025", "guidance_name": "los_rate", "guidance_family": "los_rate", "expression": "los_rate_norm", "coeff": 1.05, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_026", "guidance_name": "los_rate", "guidance_family": "los_rate", "expression": "los_rate_norm", "coeff": 1.3, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_027", "guidance_name": "los_rate", "guidance_family": "los_rate", "expression": "los_rate_norm", "coeff": 1.3, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_028", "guidance_name": "los_rate", "guidance_family": "los_rate", "expression": "los_rate_norm", "coeff": 1.55, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_029", "guidance_name": "los_rate", "guidance_family": "los_rate", "expression": "los_rate_norm", "coeff": 1.55, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_030", "guidance_name": "los_mix", "guidance_family": "los_mix", "expression": "(los_rate_norm + 0.5 * heading_err)", "coeff": 0.55, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_031", "guidance_name": "los_mix", "guidance_family": "los_mix", "expression": "(los_rate_norm + 0.5 * heading_err)", "coeff": 0.55, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_032", "guidance_name": "los_mix", "guidance_family": "los_mix", "expression": "(los_rate_norm + 0.5 * heading_err)", "coeff": 0.8, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_033", "guidance_name": "los_mix", "guidance_family": "los_mix", "expression": "(los_rate_norm + 0.5 * heading_err)", "coeff": 0.8, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_034", "guidance_name": "los_mix", "guidance_family": "los_mix", "expression": "(los_rate_norm + 0.5 * heading_err)", "coeff": 1.05, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_035", "guidance_name": "los_mix", "guidance_family": "los_mix", "expression": "(los_rate_norm + 0.5 * heading_err)", "coeff": 1.05, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_036", "guidance_name": "los_mix", "guidance_family": "los_mix", "expression": "(los_rate_norm + 0.5 * heading_err)", "coeff": 1.3, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_037", "guidance_name": "los_mix", "guidance_family": "los_mix", "expression": "(los_rate_norm + 0.5 * heading_err)", "coeff": 1.3, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_038", "guidance_name": "los_mix", "guidance_family": "los_mix", "expression": "(los_rate_norm + 0.5 * heading_err)", "coeff": 1.55, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_039", "guidance_name": "los_mix", "guidance_family": "los_mix", "expression": "(los_rate_norm + 0.5 * heading_err)", "coeff": 1.55, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_040", "guidance_name": "pn_blend", "guidance_family": "pn_blend", "expression": "(pn_base_norm + 0.5 * heading_err_preview)", "coeff": 0.55, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_041", "guidance_name": "pn_blend", "guidance_family": "pn_blend", "expression": "(pn_base_norm + 0.5 * heading_err_preview)", "coeff": 0.55, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_042", "guidance_name": "pn_blend", "guidance_family": "pn_blend", "expression": "(pn_base_norm + 0.5 * heading_err_preview)", "coeff": 0.8, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_043", "guidance_name": "pn_blend", "guidance_family": "pn_blend", "expression": "(pn_base_norm + 0.5 * heading_err_preview)", "coeff": 0.8, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_044", "guidance_name": "pn_blend", "guidance_family": "pn_blend", "expression": "(pn_base_norm + 0.5 * heading_err_preview)", "coeff": 1.05, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_045", "guidance_name": "pn_blend", "guidance_family": "pn_blend", "expression": "(pn_base_norm + 0.5 * heading_err_preview)", "coeff": 1.05, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_046", "guidance_name": "pn_blend", "guidance_family": "pn_blend", "expression": "(pn_base_norm + 0.5 * heading_err_preview)", "coeff": 1.3, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_047", "guidance_name": "pn_blend", "guidance_family": "pn_blend", "expression": "(pn_base_norm + 0.5 * heading_err_preview)", "coeff": 1.3, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_048", "guidance_name": "pn_blend", "guidance_family": "pn_blend", "expression": "(pn_base_norm + 0.5 * heading_err_preview)", "coeff": 1.55, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_049", "guidance_name": "pn_blend", "guidance_family": "pn_blend", "expression": "(pn_base_norm + 0.5 * heading_err_preview)", "coeff": 1.55, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_050", "guidance_name": "zem_like", "guidance_family": "zem_like", "expression": "(zem_norm + 0.4 * heading_err)", "coeff": 0.55, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_051", "guidance_name": "zem_like", "guidance_family": "zem_like", "expression": "(zem_norm + 0.4 * heading_err)", "coeff": 0.55, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_052", "guidance_name": "zem_like", "guidance_family": "zem_like", "expression": "(zem_norm + 0.4 * heading_err)", "coeff": 0.8, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_053", "guidance_name": "zem_like", "guidance_family": "zem_like", "expression": "(zem_norm + 0.4 * heading_err)", "coeff": 0.8, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_054", "guidance_name": "zem_like", "guidance_family": "zem_like", "expression": "(zem_norm + 0.4 * heading_err)", "coeff": 1.05, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_055", "guidance_name": "zem_like", "guidance_family": "zem_like", "expression": "(zem_norm + 0.4 * heading_err)", "coeff": 1.05, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_056", "guidance_name": "zem_like", "guidance_family": "zem_like", "expression": "(zem_norm + 0.4 * heading_err)", "coeff": 1.3, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_057", "guidance_name": "zem_like", "guidance_family": "zem_like", "expression": "(zem_norm + 0.4 * heading_err)", "coeff": 1.3, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_058", "guidance_name": "zem_like", "guidance_family": "zem_like", "expression": "(zem_norm + 0.4 * heading_err)", "coeff": 1.55, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_059", "guidance_name": "zem_like", "guidance_family": "zem_like", "expression": "(zem_norm + 0.4 * heading_err)", "coeff": 1.55, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_060", "guidance_name": "cross_vel", "guidance_family": "cross_vel", "expression": "(cross_vel_norm + 0.3 * lead_sin)", "coeff": 0.55, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_061", "guidance_name": "cross_vel", "guidance_family": "cross_vel", "expression": "(cross_vel_norm + 0.3 * lead_sin)", "coeff": 0.55, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_062", "guidance_name": "cross_vel", "guidance_family": "cross_vel", "expression": "(cross_vel_norm + 0.3 * lead_sin)", "coeff": 0.8, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_063", "guidance_name": "cross_vel", "guidance_family": "cross_vel", "expression": "(cross_vel_norm + 0.3 * lead_sin)", "coeff": 0.8, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_064", "guidance_name": "cross_vel", "guidance_family": "cross_vel", "expression": "(cross_vel_norm + 0.3 * lead_sin)", "coeff": 1.05, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_065", "guidance_name": "cross_vel", "guidance_family": "cross_vel", "expression": "(cross_vel_norm + 0.3 * lead_sin)", "coeff": 1.05, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_066", "guidance_name": "cross_vel", "guidance_family": "cross_vel", "expression": "(cross_vel_norm + 0.3 * lead_sin)", "coeff": 1.3, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_067", "guidance_name": "cross_vel", "guidance_family": "cross_vel", "expression": "(cross_vel_norm + 0.3 * lead_sin)", "coeff": 1.3, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_068", "guidance_name": "cross_vel", "guidance_family": "cross_vel", "expression": "(cross_vel_norm + 0.3 * lead_sin)", "coeff": 1.55, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_069", "guidance_name": "cross_vel", "guidance_family": "cross_vel", "expression": "(cross_vel_norm + 0.3 * lead_sin)", "coeff": 1.55, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_070", "guidance_name": "tgo_weighted", "guidance_family": "tgo_weighted", "expression": "(heading_err * (1.0 + tgo_norm))", "coeff": 0.55, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_071", "guidance_name": "tgo_weighted", "guidance_family": "tgo_weighted", "expression": "(heading_err * (1.0 + tgo_norm))", "coeff": 0.55, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_072", "guidance_name": "tgo_weighted", "guidance_family": "tgo_weighted", "expression": "(heading_err * (1.0 + tgo_norm))", "coeff": 0.8, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_073", "guidance_name": "tgo_weighted", "guidance_family": "tgo_weighted", "expression": "(heading_err * (1.0 + tgo_norm))", "coeff": 0.8, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_074", "guidance_name": "tgo_weighted", "guidance_family": "tgo_weighted", "expression": "(heading_err * (1.0 + tgo_norm))", "coeff": 1.05, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_075", "guidance_name": "tgo_weighted", "guidance_family": "tgo_weighted", "expression": "(heading_err * (1.0 + tgo_norm))", "coeff": 1.05, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_076", "guidance_name": "tgo_weighted", "guidance_family": "tgo_weighted", "expression": "(heading_err * (1.0 + tgo_norm))", "coeff": 1.3, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_077", "guidance_name": "tgo_weighted", "guidance_family": "tgo_weighted", "expression": "(heading_err * (1.0 + tgo_norm))", "coeff": 1.3, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_078", "guidance_name": "tgo_weighted", "guidance_family": "tgo_weighted", "expression": "(heading_err * (1.0 + tgo_norm))", "coeff": 1.55, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_079", "guidance_name": "tgo_weighted", "guidance_family": "tgo_weighted", "expression": "(heading_err * (1.0 + tgo_norm))", "coeff": 1.55, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_080", "guidance_name": "lead_mix", "guidance_family": "lead_mix", "expression": "(lead_sin + 0.5 * los_rate_norm)", "coeff": 0.55, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_081", "guidance_name": "lead_mix", "guidance_family": "lead_mix", "expression": "(lead_sin + 0.5 * los_rate_norm)", "coeff": 0.55, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_082", "guidance_name": "lead_mix", "guidance_family": "lead_mix", "expression": "(lead_sin + 0.5 * los_rate_norm)", "coeff": 0.8, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_083", "guidance_name": "lead_mix", "guidance_family": "lead_mix", "expression": "(lead_sin + 0.5 * los_rate_norm)", "coeff": 0.8, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_084", "guidance_name": "lead_mix", "guidance_family": "lead_mix", "expression": "(lead_sin + 0.5 * los_rate_norm)", "coeff": 1.05, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_085", "guidance_name": "lead_mix", "guidance_family": "lead_mix", "expression": "(lead_sin + 0.5 * los_rate_norm)", "coeff": 1.05, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_086", "guidance_name": "lead_mix", "guidance_family": "lead_mix", "expression": "(lead_sin + 0.5 * los_rate_norm)", "coeff": 1.3, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_087", "guidance_name": "lead_mix", "guidance_family": "lead_mix", "expression": "(lead_sin + 0.5 * los_rate_norm)", "coeff": 1.3, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_088", "guidance_name": "lead_mix", "guidance_family": "lead_mix", "expression": "(lead_sin + 0.5 * los_rate_norm)", "coeff": 1.55, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_089", "guidance_name": "lead_mix", "guidance_family": "lead_mix", "expression": "(lead_sin + 0.5 * los_rate_norm)", "coeff": 1.55, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_090", "guidance_name": "range_bias", "guidance_family": "range_bias", "expression": "((0.6 + range_norm) * heading_err_preview)", "coeff": 0.55, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_091", "guidance_name": "range_bias", "guidance_family": "range_bias", "expression": "((0.6 + range_norm) * heading_err_preview)", "coeff": 0.55, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_092", "guidance_name": "range_bias", "guidance_family": "range_bias", "expression": "((0.6 + range_norm) * heading_err_preview)", "coeff": 0.8, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_093", "guidance_name": "range_bias", "guidance_family": "range_bias", "expression": "((0.6 + range_norm) * heading_err_preview)", "coeff": 0.8, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_094", "guidance_name": "range_bias", "guidance_family": "range_bias", "expression": "((0.6 + range_norm) * heading_err_preview)", "coeff": 1.05, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_095", "guidance_name": "range_bias", "guidance_family": "range_bias", "expression": "((0.6 + range_norm) * heading_err_preview)", "coeff": 1.05, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_096", "guidance_name": "range_bias", "guidance_family": "range_bias", "expression": "((0.6 + range_norm) * heading_err_preview)", "coeff": 1.3, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_097", "guidance_name": "range_bias", "guidance_family": "range_bias", "expression": "((0.6 + range_norm) * heading_err_preview)", "coeff": 1.3, "lookahead": 0.35}
+{"controller_id": "uav_term_ctrl_098", "guidance_name": "range_bias", "guidance_family": "range_bias", "expression": "((0.6 + range_norm) * heading_err_preview)", "coeff": 1.55, "lookahead": 0.0}
+{"controller_id": "uav_term_ctrl_099", "guidance_name": "range_bias", "guidance_family": "range_bias", "expression": "((0.6 + range_norm) * heading_err_preview)", "coeff": 1.55, "lookahead": 0.35}
