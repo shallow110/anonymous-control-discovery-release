@@ -1,4 +1,4 @@
-# NCS open-source dataset collection
+#  open-source dataset collection
 
 This folder contains the dataset collection needed by the code release:
 
