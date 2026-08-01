@@ -21,8 +21,21 @@ Default evaluation and generation commands load main-experiment artifacts from `
 ## Install
 
 ```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
+
+Tested versions are pinned in `requirements.txt`:
+
+- Python `3.8.1`
+- NumPy `1.24.3`
+- scikit-learn `1.3.2`
+- Matplotlib `3.7.4`
+- PyTorch `2.1.1`
+
+The CPU demo does not require non-standard hardware. Typical installation time on a normal desktop computer is about 5-15 minutes.
 
 ## Main smoke commands
 
@@ -37,3 +50,21 @@ python tests\smoke_generalization.py
 ```
 
 Full training uses the same entry points without the smoke-sized `--max_rows` and reduced model arguments.
+
+## Demo expected output
+
+The two shortest checks are:
+
+```powershell
+python -B tests\smoke_main.py
+python -B tests\smoke_generalization.py
+```
+
+Expected output:
+
+```text
+smoke_main ok | rows=16 | targets=152 | structures=100 | vocab=203 | type_env=22
+smoke_generalization ok | tasks=4 | rows={'low_dimensional': 32000, 'planar_quadrotor': 32000, 'unicycle': 32000, 'uav_terminal': 16000} | vocab=17 | feature_dim=25
+```
+
+Expected runtime on a normal desktop computer: under 2 minutes after installation.
